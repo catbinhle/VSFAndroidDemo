@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Vsf Android</string>
+    <string name="media_images">Media Images</string>
+    <string name="compress_image">Compress Image</string>
+    <string name="get_image_info">Get Image Info</string>
+    <string name="preview_image">Preview Image</string>
+    <string name="save_image">Save Image</string>
+    <string name="choose_image">Choose Image</string>
+    <string name="selected_count">Selected: %1$d</string>
+</resources>
